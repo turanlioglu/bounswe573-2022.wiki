@@ -4,6 +4,6 @@ Welcome to the bounswe573-2022 wiki!
 
 ## Youtube
 
-Git For Ages 4 and Up --> https://www.youtube.com/watch?v=1ffBJ4sVUb4
-Git & GitHub Crash Course for Beginners --> https://www.youtube.com/watch?v=SWYqp7iY_Tc
+* Git For Ages 4 and Up --> https://www.youtube.com/watch?v=1ffBJ4sVUb4
+* Git & GitHub Crash Course for Beginners --> https://www.youtube.com/watch?v=SWYqp7iY_Tc
 
