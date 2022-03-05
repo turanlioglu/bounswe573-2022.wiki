@@ -80,13 +80,15 @@ moving a sequence of commits to a new base of commits
 ## work with others
 
 ### push
-to upload local repository content to a remote repo
+> to upload local repository content to a remote repo
+capable of overwriting changes; caution (!) should be taken when pushing.
+`git push <option> [<Remote URL><branch name><refspec>...]`
 
 ### fetch
-to download contents from a remote repo
+> to download contents from a remote repo
 
 ### pull
-to fetch and download from a remote repo and immediately update the local repo to math with the latest content
+> to fetch and download from a remote repo and immediately update the local repo to math with the latest content
 
 ### clone
 a local copy of remote repository
@@ -97,6 +99,11 @@ Difference btw. clone and pull?
 * clone --> making copy of the repo in used system
 * fork --> copying repo from GitHub account
 * pull --> fetching latest version repository
+
+### tag
+are references that point to specific points 
+generally used to capture a point in history that is used for marking the version
+
 
 
 
