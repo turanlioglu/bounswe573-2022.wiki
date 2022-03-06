@@ -11,3 +11,6 @@ Welcome to the bounswe573-2022 wiki!
 
 * Wikidata Tools (API related) --> https://www.wikidata.org/wiki/Wikidata:Tools
 
+## Wiki Language
+
+* https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
