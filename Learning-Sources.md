@@ -9,5 +9,5 @@ Welcome to the bounswe573-2022 wiki!
 
 ## APIs on WikiData
 
-* https://www.wikidata.org/wiki/Wikidata:Tools
+* Wikidata Tools (API related) --> https://www.wikidata.org/wiki/Wikidata:Tools
 
