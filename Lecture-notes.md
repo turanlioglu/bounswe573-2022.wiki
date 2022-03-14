@@ -1,4 +1,117 @@
 This wiki file will be updated in weekly basis.
 
 
-***
+# Week 1 
+
+## Git & GitHub Crash Course for Beginners
+
+This document is based on learning in YouTube channel: https://www.youtube.com/watch?v=SWYqp7iY_Tc
+
+### What is GIT?
+
+Version Control System for tracking changes in computer files
+
+* enables distributed version control
+* coordinates work in btw. multiple developers
+* shows who made what changes and when
+* enables to revert back at any time
+* local & remote repos
+
+### Concepts of GIT
+
+* keeps track of code history
+* takes "snapshots" of files
+* able to give decision when to take a snapshot by making a "commit"
+* able to visit any snapshots at any time
+* able to stage files before committing
+
+### Basic commands
+
+* `git init` -- initialize local git repository
+* `git add <file>` -- add file(s) to index
+* `git status` -- check status of working tree
+* `git commit` -- commit changes in index
+* `git push` -- push to remote repository
+* `git pull` -- pull latest from remote repository
+* `git clone` -- clone repository into a new directory
+
+### Use of GIT
+
+* `git config --global user.name 'Sabahattin Erdem Turanlioglu'`
+* `git config --global user.email 'erdem.turanlioglu@boun.edu.tr'`
+* `git add index.html` -- adds the "index.html" to the staging area
+* `git status` -- to check to see the staging area
+* `git rm `--cached index.html -- both files are untracked
+*` git add *.html `-- adds all file with extension .html
+* `git add .` -- adds all files into staging area
+* `git commit` -- opens "vim editor", then to activate the typing need to click "I" to open insert mode
+
+## Git For Ages 4 and Up
+
+**The first topic ** is to understand the git environment, which is clearly well defined in "Git For Ages 4 and Up"(https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
+Main words to familiar with: "init", "clone", "diff", "log", "status", "add", "commit", "checkout", "branch", "merge", "push" and "pull"
+
+Directed Acyclic Graph
+
+Simply it means, a conceptual representation of a series of activities.
+
+### `git init` 
+
+when you in a repository, git has done created .git/ (git directory) it is the empty git repository
+
+### `git add`
+
+add writes things to the repository
+
+### `git commit`
+
+has taken what it is already written to the repository and created a commit object, which has an ID and it puts a label on it: "HEAD" and "MASTER"
+
+"What get has stored is the copy is file, and when edit and save it, git still has original file The difference is what's on the disk and what's in the repository. So, when add functions is used, it generates a new node in the system. Later, commit function add labels in this node."
+
+### `git branch`
+
+adds new label in the node
+
+### `git merge`
+
+carries the labels into the most upper node
+
+### `git reset`
+
+moves the current label arbitrary
+
+### `rebase`
+
+moving a sequence of commits to a new base of commits
+
+### `git push`
+
+to upload local repository content to a remote repo capable of overwriting changes; caution (!) should be taken when pushing. git push <option> [<Remote URL><branch name><refspec>...]
+
+### `git fetch`
+
+to download contents from a remote repo
+
+### `git pull`
+
+to fetch and download from a remote repo and immediately update the local repo to math with the latest content
+
+### `git clone`
+
+a local copy of remote repository it accesses the repo through a remote URL
+
+### `tag`
+
+are references that point to specific points generally used to capture a point in history that is used for marking the version
+
+## Difference btw. clone and pull?
+
+clone --> making copy of the repo in used system
+fork --> copying repo from GitHub account
+pull --> fetching latest version repository
+
+
+
+
