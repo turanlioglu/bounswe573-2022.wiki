@@ -1,7 +1,7 @@
 This wiki file will be updated in weekly basis.
 
 
-# Week 1 
+# Week 1 _(7.3.22)_
 
 ## Git & GitHub Crash Course for Beginners
 
