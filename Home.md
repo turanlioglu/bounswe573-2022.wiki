@@ -4,3 +4,15 @@ In this repo, I will share the new learnings throughout the semester.
 The class is mainly is about practices of software development.
 
 
+* [Week 1](https://github.com/turanlioglu/bounswe573-2022/wiki/Learning-GitHub-environment#week-1-7322)
+
+Learning GitHub repositories and how to use Wiki pages
+
+* [Week 2](https://github.com/turanlioglu/bounswe573-2022/wiki/Learning-GitHub-environment#week2-15322)
+
+Django environment set up and first use of push function to publish in GitHub repo.
+
+* [Week 3](https://github.com/turanlioglu/bounswe573-2022/wiki/Learning-GitHub-environment#week-3-22322)
+
+Creating requirements for project.
+project subject: co-learning platform
