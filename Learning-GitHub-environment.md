@@ -113,7 +113,7 @@ fork --> copying repo from GitHub account
 pull --> fetching latest version repository
 
 
-# week2 _(15.3.22)_
+# Week 2 _(15.3.22)_
 
 ## Start using Django
 
@@ -146,7 +146,7 @@ database set up (PostgreSQL)
 * `pip install psycopg2-binary` for the PostgreSQL connection
 * `python manage.py migrate` -- to update the server with changes
 
-# week 3 _(22.3.22)_
+# Week 3 _(22.3.22)_
 
 ## Project topic: creating co-learning platform
 
