@@ -152,6 +152,27 @@ database set up (PostgreSQL)
 
 For this purpose there will be need to know the requirements of the web application.
 
-
-
+* Will it work with any device?
+* Is it secure?
+* Is it accessible?
+* Does platform provide analytics?
+* Does platform provide user feedbacks on a specific course?
+* Does platform provide recommended courses for the user?
+* Is the system be reliable?
+* Will the system be free?
+* Will users can create learning rooms to enhance their learnings?
+* Does platform provide forums for discussions?
+* Will courses be in video format?
+* Will courses have subject related exercises to increase the learning?
+* Can user take notes into the platform while having lecture?
+* Can user import/export files?
+* Will system provide to course instructor to update the course material?
+* Will system provide to download the course material?
+* Will system show users to progress in that course?
+* Will system send notification to user as a reminder to continue that course?
+* Will courses have any due date to finish it?
+* Will courses have curriculum of subjects?
+* Will platform have any designed courses for any professions?
+* Will platform sustain any certificate as a proof of course has finished?
+* Will course have any graduation exam on regarding to achieve a certificate?
 
