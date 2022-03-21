@@ -146,6 +146,12 @@ database set up (PostgreSQL)
 * `pip install psycopg2-binary` for the PostgreSQL connection
 * `python manage.py migrate` -- to update the server with changes
 
+# week 3 _(22.3.22)_
+
+## Project topic: creating co-learning platform
+
+For this purpose there will be need to know the requirements of the web application.
+
 
 
 
