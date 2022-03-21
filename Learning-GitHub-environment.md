@@ -113,5 +113,39 @@ fork --> copying repo from GitHub account
 pull --> fetching latest version repository
 
 
+# week2 _(15.3.22)_
+
+## Start using Django
+
+Django enables to take web applications from concept to launch in a matter of hours.
+
+* fast paced
+* enables to work with different sources
+* secure
+* scalable
+* versatile
+
+## Documentation for MacOS
+
+creating environment -- `python3 -m vent .`
+activating the environment -- `source bin/activate`
+installing Django -- `pip install django` (it installs the necessary version for the env 'generally 4 or higher')
+database set up (PostgreSQL) 
+* in created env, the env should be activated firstly. 
+* Then, any project should be started in the env. 
+* control for the env with `python manage.py runserver`
+* open pgAdmin4 for creation of DB in the PostgreSQL
+* setting.py update with relative PostgreSQL needs
+   * NAME
+   * USER 
+   * PASSWORD 
+   * HOST
+   * POST
+
+* migrate the table `python manage.py make migrations`
+* `pip install psycopg2-binary` for the PostgreSQL connection
+* `python manage.py migrate` -- to update the server with changes
+
+
 
 
