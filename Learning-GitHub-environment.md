@@ -176,3 +176,41 @@ For this purpose there will be need to know the requirements of the web applicat
 * Will platform sustain any certificate as a proof of course has finished?
 * Will course have any graduation exam on regarding to achieve a certificate?
 
+# Week 4 _(28.03.2022)_
+
+Scenarios that can be observed in the created co-learning platform:
+
+1. Source sharing
+In room, people may share unrelated sources with the others. And this may create a complexity on searching the needed source
+or every added source may notify people too much.
+
+2. Spams
+Some people, who are unrelated with the space, may enter the area for advertisement purposes.
+These kind of people just different kind of announcement, which may affect the working in the environment.
+
+3. Silent users
+In room, the participation is important to sustain and when it is a co-learning platform, people contribute the space with 
+their knowledge to help other people to learn & understand more on the space subject.
+
+4. Room creation
+There won't be any room beside than learning
+
+5. Document sharing / file extensions
+The files should be unchangeable format, while the information should be remain for others who will use in future.
+Also, source should have some important features, such as DOI number, type of paper before share. It is important to have trustful information.
+
+6. Link sharing
+Platform should enable to share links, but of course links should not contain any corrupted information
+
+7. Mapping tools for to save the discussion notes
+Tools should be added to the space and these tools should have different kind of features to highlight important notes, such as different use of colors, different typing styles, diagrams, bulletins etc.
+
+8. Team meeting scheduler
+One of the most effective way to learn is to have group discussions, so that the group members should set a weekly meetings to gather and discuss on week's subject, for that reason there may be need of a scheduler and a video chatting extensions.
+While video chatting, there may be need to screen sharing, note taking tools to save the ideas or show it to the others.
+Meanwhile, the chatting feature is also important to discuss not just with a voice or also in text.
+Finally, polling can be necessary to get member feedback on specific discussions to see what is the general idea on the subject.
+
+
+
+
