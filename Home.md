@@ -16,3 +16,8 @@ Django environment set up and first use of push function to publish in GitHub re
 
 Creating requirements for project.
 project subject: co-learning platform
+
+* [Week 4](https://github.com/turanlioglu/bounswe573-2022/wiki/Learning-GitHub-environment#week-4-28032022)
+
+Setting some mock-up activities for potential use of co-learning platform.
+
