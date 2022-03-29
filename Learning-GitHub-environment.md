@@ -178,6 +178,25 @@ For this purpose there will be need to know the requirements of the web applicat
 
 # Week 4 _(28.03.2022)_
 
+Requirements:
+
+* The system shall support web.
+* The system shall have an easy registration.
+* The system shall have scheduling future for meetings.
+* The system shall provide users to ask & answer to the questions.
+* The system shall provide voting feature.
+* The system shall have user profiles that users can edit with informations.
+* The system shall have crowd filtering for false information and harassment.
+* The system shall have collaborative editing in the channels.
+* The system shall have searching system for to search specific subject in the main page.
+* The system shall have searching system for to search subjects in the channel.
+* The channels shall support file sharing with the limit of 25 MB.
+* The channels shall have multimedia message sharing.
+* The channels shall have unlimited member.
+* The web application shall have a learning tracking system by personnaly created quizzes.
+* The web application shall enable users to create badges on achievements.
+
+
 Scenarios that can be observed in the created co-learning platform:
 
 1. Source sharing
