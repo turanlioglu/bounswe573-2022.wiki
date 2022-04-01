@@ -231,7 +231,9 @@ Meanwhile, the chatting feature is also important to discuss not just with a voi
 Finally, polling can be necessary to get member feedback on specific discussions to see what is the general idea on the subject.
 
 There will be potential updates on the mock-ups...
+Main diagram:
 ![MockUp1](https://user-images.githubusercontent.com/75537017/161258029-c24f92fe-fe6e-438f-a3fb-87a1dc191c84.png)
+First update:
 ![MockUp_updated](https://user-images.githubusercontent.com/75537017/161258033-ef35711f-d428-4778-95a1-c473f1c5814b.png)
 
 
