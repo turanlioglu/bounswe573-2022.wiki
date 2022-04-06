@@ -21,3 +21,7 @@ project subject: co-learning platform
 
 Setting some mock-up activities for potential use of co-learning platform.
 
+* [Week 5](https://github.com/turanlioglu/bounswe573-2022/wiki/Documentations-throughout-the-semester#week-5-5422)
+
+First milestone report and deliverables.
+
