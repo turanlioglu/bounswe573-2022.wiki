@@ -235,36 +235,84 @@ Main diagram:
 ![MockUp1](https://user-images.githubusercontent.com/75537017/161258029-c24f92fe-fe6e-438f-a3fb-87a1dc191c84.png)
 First update:
 ![MockUp_updated](https://user-images.githubusercontent.com/75537017/161258033-ef35711f-d428-4778-95a1-c473f1c5814b.png)
-Additional mockup designs:
-* Notifications
-![MockUp_notifications](https://user-images.githubusercontent.com/75537017/162015750-78737507-4b0f-4013-9e66-cd0265f50acd.png)
-* Messaging page
-![MockUp_messagingpage](https://user-images.githubusercontent.com/75537017/162015780-8dd8dfdd-1af0-4f50-84d1-c213dd85b21e.png)
-* Help desk
-![MockUp_helpdesk](https://user-images.githubusercontent.com/75537017/162015933-abaddef8-327a-49a1-97f2-91727b7baece.png)
+Additional mockup design, Notification page:
+
+![MockUp_notifications](https://user-images.githubusercontent.com/75537017/162019851-daa634cd-4ed5-43b7-a643-1da46644bf9b.png)
+
+Messaging page:
+
+![MockUp_messagingpage](https://user-images.githubusercontent.com/75537017/162020050-5f640f32-83cf-4f10-abb6-0caebb69405a.png)
+
+Help desk page:
+
+![MockUp_helpdesk](https://user-images.githubusercontent.com/75537017/162020115-cd0a20d0-3985-4b99-abbe-3f382ad10480.png)
 
 # Week 5 _(5.4.22)_
 
-Milestone submission.
-Previous work has been summarized in the milestone report.
-Additionally, the software design document is created. 
+* Milestone submission.
+* Previous work has been summarized in the milestone report.
+* Additionally, the software design document is created. 
+
+***
 
 * Use case diagram of co-learning platform
+
 ![UseCaseDiagram](https://user-images.githubusercontent.com/75537017/162016388-cc532edc-6ce1-436f-bf5f-c5d0c3e4b3eb.png)
 
 * Class diagram
+
 ![ClassDiagram](https://user-images.githubusercontent.com/75537017/162016464-9061ea3e-add5-401f-b349-d3d4dd90e11a.png)
 
 * Sequence diagrams with related all actions explained
+
 1. Registration
+
 ![SequenceDiagram_registration](https://user-images.githubusercontent.com/75537017/162016555-1b69570e-928a-4b4c-bba6-ed550f5aa19a.png)
 
 2. Log-in
+
 ![SequenceDiagram_login](https://user-images.githubusercontent.com/75537017/162016755-0fea350f-0e50-4fc0-9ba6-ff0d7527efb2.png)
 
 3. Log-out
+
 ![SequenceDiagram_logout](https://user-images.githubusercontent.com/75537017/162016796-31beea6c-f6ad-41fd-b02c-401202d5e497.png)
 
-4. 
+4. Request to follow users
 
+![SequenceDiagram_requestToFollow](https://user-images.githubusercontent.com/75537017/162020824-f7d0bb98-e37e-438f-b418-77b9d89cbadf.png)
+
+5. Posting new message
+
+![SequenceDiagram_postcomment](https://user-images.githubusercontent.com/75537017/162020922-3888d86b-2db6-490d-8e1a-7427a209eea2.png)
+
+6. Answering messages
+
+![SequenceDiagram_answercomment](https://user-images.githubusercontent.com/75537017/162021089-63c9baa8-6fc6-4e2d-ad18-13f0e7a8810a.png)
+
+7. Open user profile pages
+
+![SequenceDiagram_openprofilepages](https://user-images.githubusercontent.com/75537017/162021132-145d342e-2191-4c52-bd60-244dd045a20a.png)
+
+8. Create tasks & add tagsSequenceDiagram_assigntask_addtag
+
+![SequenceDiagram_assigntask_addtag](https://user-images.githubusercontent.com/75537017/162021312-ed3196f8-180f-4620-a936-05ba2e94c78c.png)
+
+9. Schedule meetings
+
+![SequenceDiagram_scheduler](https://user-images.githubusercontent.com/75537017/162021402-29246c26-e02e-4ddd-998d-91d0af291935.png)
+
+10. Vote
+
+![SequenceDiagram_vote](https://user-images.githubusercontent.com/75537017/162021470-5ce01042-7ed8-435f-a619-3dd1135a0829.png)
+
+11. Messaging & answering
+
+![SequenceDiagram_sentmessage](https://user-images.githubusercontent.com/75537017/162021613-bffbdc73-f6f3-44fe-86ec-8d39e95f2f92.png)
+
+
+![SequenceDiagram_returnmessage](https://user-images.githubusercontent.com/75537017/162021586-04288bc1-6db3-4d43-882b-c2cccdaf78e2.png)
+
+12. Create ticket
+
+![SequenceDiagram_ticket](https://user-images.githubusercontent.com/75537017/162021693-b266cd66-369f-4c20-a907-8073a6cf103c.png)
 
