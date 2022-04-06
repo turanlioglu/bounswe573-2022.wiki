@@ -1,7 +1,7 @@
 This wiki file will be updated in weekly basis.
 
 
-# Week 1 _(7.3.22)_
+# Week 1 _(07.03.2022)_
 
 ## Git & GitHub Crash Course for Beginners
 
@@ -113,7 +113,7 @@ fork --> copying repo from GitHub account
 pull --> fetching latest version repository
 
 
-# Week 2 _(15.3.22)_
+# Week 2 _(15.03.2022)_
 
 ## Start using Django
 
@@ -146,7 +146,7 @@ database set up (PostgreSQL)
 * `pip install psycopg2-binary` for the PostgreSQL connection
 * `python manage.py migrate` -- to update the server with changes
 
-# Week 3 _(22.3.22)_
+# Week 3 _(22.03.2022)_
 
 ## Project topic: creating co-learning platform
 
@@ -247,7 +247,7 @@ Help desk page:
 
 ![MockUp_helpdesk](https://user-images.githubusercontent.com/75537017/162020115-cd0a20d0-3985-4b99-abbe-3f382ad10480.png)
 
-# Week 5 _(5.4.22)_
+# Week 5 _(05.04.2022)_
 
 * Milestone submission.
 * Previous work has been summarized in the milestone report.
