@@ -1,7 +1,7 @@
 This wiki file will be updated in weekly basis.
 
 
-# Week 1 _(07.03.2022)_
+# W1 -- Learning GitHub environment
 
 Git & GitHub Crash Course for Beginners
 
@@ -113,7 +113,7 @@ fork --> copying repo from GitHub account
 pull --> fetching latest version repository
 
 
-# Week 2 _(15.03.2022)_
+# W2 -- First project with Django
 
 Start using Django
 
@@ -146,7 +146,7 @@ database set up (PostgreSQL)
 * `pip install psycopg2-binary` for the PostgreSQL connection
 * `python manage.py migrate` -- to update the server with changes
 
-# Week 3 _(22.03.2022)_
+# W3 -- Requirements elicitation
 
 Project topic: creating co-learning platform
 
@@ -176,7 +176,7 @@ For this purpose there will be need to know the requirements of the web applicat
 * Will platform sustain any certificate as a proof of course has finished?
 * Will course have any graduation exam on regarding to achieve a certificate?
 
-# Week 4 _(28.03.2022)_
+# W4 -- Requirements analysis & scenarios & basic mockup designs
 
 Requirements:
 
@@ -247,7 +247,7 @@ Help desk page:
 
 ![MockUp_helpdesk](https://user-images.githubusercontent.com/75537017/162020115-cd0a20d0-3985-4b99-abbe-3f382ad10480.png)
 
-# Week 5 _(05.04.2022)_
+# W5 -- Software designs / Use case, Class and Sequence diagrams
 
 * Milestone submission.
 * Previous work has been summarized in the milestone report.
