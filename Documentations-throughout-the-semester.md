@@ -235,6 +235,36 @@ Main diagram:
 ![MockUp1](https://user-images.githubusercontent.com/75537017/161258029-c24f92fe-fe6e-438f-a3fb-87a1dc191c84.png)
 First update:
 ![MockUp_updated](https://user-images.githubusercontent.com/75537017/161258033-ef35711f-d428-4778-95a1-c473f1c5814b.png)
+Additional mockup designs:
+* Notifications
+![MockUp_notifications](https://user-images.githubusercontent.com/75537017/162015750-78737507-4b0f-4013-9e66-cd0265f50acd.png)
+* Messaging page
+![MockUp_messagingpage](https://user-images.githubusercontent.com/75537017/162015780-8dd8dfdd-1af0-4f50-84d1-c213dd85b21e.png)
+* Help desk
+![MockUp_helpdesk](https://user-images.githubusercontent.com/75537017/162015933-abaddef8-327a-49a1-97f2-91727b7baece.png)
 
+# Week 5 _(5.4.22)_
+
+Milestone submission.
+Previous work has been summarized in the milestone report.
+Additionally, the software design document is created. 
+
+* Use case diagram of co-learning platform
+![UseCaseDiagram](https://user-images.githubusercontent.com/75537017/162016388-cc532edc-6ce1-436f-bf5f-c5d0c3e4b3eb.png)
+
+* Class diagram
+![ClassDiagram](https://user-images.githubusercontent.com/75537017/162016464-9061ea3e-add5-401f-b349-d3d4dd90e11a.png)
+
+* Sequence diagrams with related all actions explained
+1. Registration
+![SequenceDiagram_registration](https://user-images.githubusercontent.com/75537017/162016555-1b69570e-928a-4b4c-bba6-ed550f5aa19a.png)
+
+2. Log-in
+![SequenceDiagram_login](https://user-images.githubusercontent.com/75537017/162016755-0fea350f-0e50-4fc0-9ba6-ff0d7527efb2.png)
+
+3. Log-out
+![SequenceDiagram_logout](https://user-images.githubusercontent.com/75537017/162016796-31beea6c-f6ad-41fd-b02c-401202d5e497.png)
+
+4. 
 
 
