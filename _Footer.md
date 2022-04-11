@@ -9,4 +9,11 @@ Spent Time
 |Documentation           |2,5        | [Link](https://github.com/turanlioglu/bounswe573-2022/wiki/Git-For-Ages-4-and-Up)| 13-14.3.22|
 |Mock-ups           |1        | | 24.3.22|
 |Mock-ups  revision & update      |3       | | 31.3.22 - 1.4.22|
+|Milestone 1 & deliverables     |5       | | 4.4.22 - 6.4.22|
+|Wiki update     |2      | | 7.4.22|
+|Working on co-learning platform  |2       | |8.4.22 |
+
+
+
+
 
