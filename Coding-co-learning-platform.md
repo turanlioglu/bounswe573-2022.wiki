@@ -98,4 +98,14 @@ pip install psycopg2-binary
 python manage.py makemigrations
 python manage.py migrate
 ```
+## Templates
+* Base template
+
+* Custom forms
+
+* Sidebar
+
+## Registration & Log in and Logout pages
+
+
 # Advance exercise: 
