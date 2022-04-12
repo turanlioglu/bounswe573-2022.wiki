@@ -62,7 +62,7 @@ open **settings.py**
 ```
 DATABASES = {
   'default': {
-     'ENGINE': 'Django.db.backends.psotgresql_psycopg2',
+     'ENGINE': 'django.db.backends.postgresql_psycopg2',
      'NAME': 'dbtest', # name of the database
      'USER': 'postgres',
      'PASSWORD': '1234', # password of the user
