@@ -101,11 +101,51 @@ python manage.py migrate
 ## Templates
 * Base template
 
+The frame for all pages in the application. It sets the top navigation bar, the site footer, and provides a body canvas for any page to customize. By using the base template we can ensure a standard look and feel without having to duplicate HTML code.
+
 * Custom forms
+
+Django provides a range of tools and libraries to help you build forms to accept input from site visitors, and then process and respond to the input.
+
+Django handles three distinct parts of the work involved in forms:
+
+> preparing and restructuring data to make it ready for rendering
+> creating HTML forms for the data
+> receiving and processing submitted forms and data from the client
+
+It is possible to write code that does all of this manually, but Django enables to use forms more easier way.
 
 * Sidebar
 
-## Registration & Log in and Logout pages
+For ease the navigation to users to find the page easier.
+
+## Pages
+
+* Home Page with sidebar
+
+![Colearn_HomePage](https://user-images.githubusercontent.com/75537017/163858736-7ac068e1-e780-41c4-b3e0-44fee6bdc29b.png)
+
+* Registration Page
+
+![CoLearn_RegistrationPage](https://user-images.githubusercontent.com/75537017/163858932-182e6bb8-9cb4-40b8-8caf-88fa347238be.png)
+
+* Login Page
+
+![CoLearn_LoginPage](https://user-images.githubusercontent.com/75537017/163859015-f0125bc7-afd2-43ed-a9f0-79ade28a5c5c.png)
+
+* Create Space Page (will add this create feature in the Home Page)
+
+![CoLearn_CreateSpacePage](https://user-images.githubusercontent.com/75537017/163859488-c5f8c684-0375-4c32-9e46-1544cf1d247e.png)
+
+* Spaces Page
+
+Currently, the base is ready which has not information. 
+It is done for practicing purposes.
+
+![CoLearn_SpacesPage](https://user-images.githubusercontent.com/75537017/163859741-f6023940-2afe-4253-a68f-7fdb369726f6.png)
+
+Note: All of the pages are set as a base template. Continuously upgraded throughout the project.
 
 
-# Advance exercise: 
+
+
