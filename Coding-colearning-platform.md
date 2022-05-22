@@ -146,6 +146,116 @@ It is done for practicing purposes.
 
 Note: All of the pages are set as a base template. Continuously upgraded throughout the project.
 
+Throughout the semester, the platform appearance has changed, below you can find latest version.
+
+* Home Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689101-5924a765-e621-44f4-9e7a-e4e29d10f8cf.png">
+
+* Registration Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689121-ab68d6c9-fd54-474d-896e-6b164e3ad5af.png">
+
+* Login Page 
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689146-059fc7c7-1863-4915-b812-e7c30e4394dd.png">
+
+Note: "Forget Password" linking is not working due to two-factor authentication of the gmail. I managed to apply without two-factor authentication, and with giving permission via gmail account. 
+I will add demo to show, but in production version I ll cancel regarding gmail name-password need.
+
+* Password Reset Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689250-85ae0ca5-6708-42a7-8e28-43849419242b.png">
+
+* Blog (Feed) Page
+
+After login, user is directly see the feed page. Posts are ordered as their posting date, newest will be own top.
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689351-9b51000c-6701-458e-8730-8edda30e7479.png">
+
+* All posts that user created
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690333-0842c651-3b07-47e4-8057-7857dc3550a8.png">
+
+
+* Post Detail Page
+
+With clicking "More" button in each posts in the feed page, the user is directed the detail page of that post.
+As in this example, we see the user's post, so he/she can edit-delete post.
+Additionally, we can see the "**post author**", "**posting date**", "**views count**".
+Below the page, user can observe the comments written on the post.
+Also, they can see similar posts with the actual post that they are looking.
+
+Lastly, user can like the post with clicking "like" button.
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689423-88404c0f-31e8-4fc4-b490-eb10aee1f8af.png">
+
+> editing post
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689930-38048d67-96c9-4a6c-b31b-60dad9f93c6a.png">
+
+> deleting post
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689952-fea4568f-47dd-4a4d-adec-773ed9d38ed5.png">
+
+> liking and commenting
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169689976-97c4b873-d72e-4f45-8d0d-8bf4131f6fe9.png">
+
+* Rooms Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690001-bc4ea0c1-51ef-4392-b352-3281d3650baf.png">
+
+* Room Detail Page
+
+> Not enrolled
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690025-f397ab80-eb88-4a14-a578-dc4bfaf2c743.png">
+
+> Enrolled
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690041-aca8991e-6c72-4490-a70e-c810520d6774.png">
+
+"**Posting a new message**", "**Creating a new assignment**", "**Creating a new resource**"
+
+> Posting page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690106-4803fa51-34eb-4377-bbb9-d0b53b9a5c0d.png">
+
+> Creating a new assignment
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690119-a2e28901-c3d3-4c33-9ff3-64d38617cfaa.png">
+
+> Creating a new resource
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690128-11b2f477-0186-4c70-bd03-d6041ee9dba7.png">
+
+-----
+
+* Assignment Detail Page
+--Update and Delete button should be author specific, need to fix that problem.
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690159-98cdbae1-5274-4f0a-94f8-39a931ed961d.png">
+
+
+* Submitted Assignment Detail Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690198-c2424ce3-df6b-47af-a01c-c2bbefd675fb.png">
+
+* Grading Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690235-33fbad06-b089-4380-9529-3faeed435e0b.png">
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690240-cac0ad18-a70a-4dc1-8420-cd9600e72e5d.png">
+
+* Resource Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690275-5b5fe626-5566-4c55-9fbe-eacdf2dd3d98.png">
+
+* User Profile Update Page
+
+<img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690304-99de8d7f-04e2-4cb7-bd61-f23d777192a9.png">
+
+
 
 
 
