@@ -28,4 +28,6 @@ The class is mainly is about practices of software development.
 * With starting Week 6, you can follow the progress from [here](https://github.com/turanlioglu/bounswe573-2022/wiki/Coding-colearning-platform)
 
 > *  [Installation of Django](https://github.com/turanlioglu/bounswe573-2022/wiki/Coding-colearning-platform#installation-of-django)
-
+> *  [PostgreSQL migration](https://github.com/turanlioglu/bounswe573-2022/wiki/Coding-colearning-platform#postgresql-migration-on-django)
+> *  [Templates](https://github.com/turanlioglu/bounswe573-2022/wiki/Coding-colearning-platform#templates)
+> *  [Pages](https://github.com/turanlioglu/bounswe573-2022/wiki/Coding-colearning-platform#pages)
