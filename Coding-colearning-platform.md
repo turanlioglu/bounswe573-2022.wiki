@@ -98,7 +98,7 @@ pip install psycopg2-binary
 python manage.py makemigrations
 python manage.py migrate
 ```
-## Templates
+# Templates
 * Base template
 
 The frame for all pages in the application. It sets the top navigation bar, the site footer, and provides a body canvas for any page to customize. By using the base template we can ensure a standard look and feel without having to duplicate HTML code.
@@ -119,7 +119,7 @@ It is possible to write code that does all of this manually, but Django enables 
 
 For ease the navigation to users to find the page easier.
 
-## Pages
+# Pages
 
 * Home Page with sidebar
 
@@ -254,10 +254,5 @@ Lastly, user can like the post with clicking "like" button.
 * User Profile Update Page
 
 <img width="1231" alt="image" src="https://user-images.githubusercontent.com/75537017/169690304-99de8d7f-04e2-4cb7-bd61-f23d777192a9.png">
-
-
-# Demo
-
-1 - 
 
 
